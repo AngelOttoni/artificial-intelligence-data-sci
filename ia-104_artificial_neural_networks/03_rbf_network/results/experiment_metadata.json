@@ -1,0 +1,37 @@
+{
+  "dimensions": 3,
+  "centers": 5,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "rng": "PCG64",
+  "initializer": "k-means++",
+  "stop": "repeated assignments",
+  "max_iterations": 100,
+  "sigma": "mean of ten pairwise Euclidean distances",
+  "output": "linear, no intercept, SVD least squares",
+  "variance_ddof": 0,
+  "sha256": {
+    "exemplo_rbf_treino.txt": "d3b34c7a221d4601b43e513a3317c3e91c7726bb47f8e2b8ffe2ffbb6682aaa4",
+    "test_data.txt": "723d53aa5ad27ce17b3ddf465306bd52c0dfe5a83afd3d4331809a911bf932c5"
+  },
+  "best_training": "T4",
+  "best_test": "T1",
+  "test_ordering": "MAPE, population variance, run ID",
+  "timing": "single perf_counter measurement per fit, no I/O or evaluation",
+  "slice": {
+    "variable": "x1",
+    "x2": 0.387,
+    "x3": 0.5714,
+    "reference": "inverse-distance weighting, power 2, training only"
+  },
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "2.5.1",
+    "matplotlib": "3.11.2"
+  }
+}
