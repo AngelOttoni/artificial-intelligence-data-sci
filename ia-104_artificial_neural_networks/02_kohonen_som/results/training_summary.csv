@@ -1,0 +1,6 @@
+run_id,seed,epochs,mean_quantization_error,stabilization_epoch,stabilization_status,occupied_at_end,empty_at_end,never_won,topographic_error
+T1,42,500,0.18086960525403561,160,reached,7,2,0,0.05
+T2,43,500,0.18086960525403561,160,reached,7,2,1,0.05
+T3,44,500,0.18086960525403561,160,reached,7,2,1,0.05
+T4,45,500,0.18086960525403561,160,reached,7,2,1,0.05
+T5,46,500,0.18086960525403561,160,reached,7,2,0,0.05

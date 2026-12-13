@@ -1,0 +1,38 @@
+{
+  "grid": [
+    3,
+    3
+  ],
+  "input_dimensions": 4,
+  "epochs": 500,
+  "initial_learning_rate": 0.5,
+  "initial_sigma": 1.5,
+  "learning_rate_time_constant": 100,
+  "sigma_time_constant": 100,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "rng": "PCG64",
+  "initialization": "uniform [0, 1)",
+  "order": "fixed file order",
+  "decay_index": "zero-based epoch",
+  "stability_tolerance": 0.0001,
+  "stability_window": 10,
+  "variance_ddof": 0,
+  "neuron_numbering": "one-based column-major",
+  "adjacency": "orthogonal",
+  "sha256": {
+    "exemplo_kohonen_treino.txt": "8215d6b9a3ed267afd20c62c1d992099ff2e0f779d8b9dd319daa7e9de99e1af",
+    "test_data.txt": "0830d715772dbcfd7a1c0b18c19b0930602400234986393214999acf5e08ff6a"
+  },
+  "best_training": "T1",
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "2.5.1",
+    "matplotlib": "3.11.2"
+  }
+}
