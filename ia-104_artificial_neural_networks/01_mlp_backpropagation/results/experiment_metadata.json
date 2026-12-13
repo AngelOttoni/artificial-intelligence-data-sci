@@ -1,0 +1,27 @@
+{
+  "learning_rate": 0.01,
+  "epsilon": 0.01,
+  "max_epochs": 10000,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "sha256": {
+    "training": "0ed648021f7c9bdcd8f6a87d8ba5d7e8b3772e066b59d068faef7bb654e45e96",
+    "test": "b0bfb68c640f38ada0d51eb940658b72b61a45faed285e04348d78bd978452b9"
+  },
+  "rng": "PCG64",
+  "initialization": "uniform(-0.5, 0.5)",
+  "order": "fixed online",
+  "criterion": "post-epoch half MSE < epsilon",
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.2",
+    "ipykernel": "7.3.0"
+  }
+}
