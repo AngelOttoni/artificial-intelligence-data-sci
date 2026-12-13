@@ -1,0 +1,11 @@
+repetition,seed,validation_rows_matching_train,test_rows_matching_train
+1,100,10,14
+2,101,12,9
+3,102,15,12
+4,103,13,11
+5,104,14,12
+6,105,13,9
+7,106,8,15
+8,107,10,11
+9,108,10,16
+10,109,13,10
